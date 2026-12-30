@@ -1,7 +1,7 @@
 {
   "homePhotos": [],
   "filmIntro": {
-    "zh": "基于静态影像创作积累的审美，以及学生时期个人项目的实践经验，我逐步形成了对摄影语言的理解，能够结合导演的创作意图，灵活安排机位与摄像机运动。正在持续学习专业剧组的工作流程。",
+    "zh": "基于静态影像创作积累的审美，以及学生时期个人项目的实践经验，我逐步形成了对摄影语言的理解，能够结合导演的创作意图，灵活制作分镜并设计灯光，熟练操控各类型号电影机。",
     "en": "Drawing on the aesthetic sensibility developed through still photography and hands-on experience from personal projects as a student, I have developed an understanding of cinematographic language and can adapt camera placement and movement to the director’s creative vision. I continue to learn the workflows of professional film crews."
   },
   "name": "墨岩",
@@ -76,8 +76,8 @@
       },
       {
         "text": {
-          "zh": "拥有多年静态影像创作经验，熟悉多种数码摄影设备及中画幅胶片摄影工艺，目前开展当代摄影与环境人像创作，并学习棚拍流程。\n",
-          "en": "I have several years of experience in still photography and am proficient with a range of digital cameras and medium-format film photography techniques. My current practice focuses on contemporary photography and environmental portraiture, alongside learning studio photography workflows."
+          "zh": "拥有多年静态影像创作经验，熟悉多种数码摄影设备及中画幅胶片摄影工艺，开展当代摄影与环境人像创作，目前正向动态影像方向发展，可进行灯光设计，根据与剧本相契合的视听语言设计分镜并现场操作摄影机。\n",
+          "en": "With several years of experience in still photography, I am proficient in a range of digital camera systems and medium-format film photography techniques. My creative practice focuses on contemporary photography and environmental portraiture.\n\nI am currently expanding my practice into cinematography, with skills in lighting design, visual storytelling, script-driven storyboard development, and on-set camera operation."
         }
       },
       {
@@ -94,8 +94,8 @@
       },
       {
         "text": {
-          "zh": "MBTI为ENFJ，重视计划，擅长表达与现场沟通协调，可参与剧组管理、计划安排及信息传递。目前持续跟组学习，将影像感知与沟通能力转化为实际创作贡献；希望通过学习与实践，承担摄影助理、跟焦、灯光助理、录音助理及副导演相关工作。",
-          "en": "As an ENFJ, I value planning, clear communication and on-set coordination, and can contribute to production organisation, scheduling and information flow. Through ongoing on-set learning, I am translating my visual awareness and communication skills into practical contributions. I hope to develop towards roles in camera assistance, focus pulling, lighting assistance, sound assistance and assistant directing."
+          "zh": "MBTI为ENFJ，重视计划，擅长表达与现场沟通协调，可参与剧组管理、计划安排及信息传递。目前正持续学习，将影像感知与沟通能力转化为实际创作贡献",
+          "en": "With an ENFJ personality type, I value planning and organisation, with strong communication and on-set coordination skills. I am capable of contributing to production management, scheduling, and communication across departments.\n\nI am committed to continuous learning, translating my visual sensibility and interpersonal skills into meaningful creative contributions."
         }
       },
       {
@@ -119,7 +119,7 @@
           "zh": "邮箱",
           "en": "Email"
         },
-        "value": "",
+        "value": "2825724657@qq.com",
         "url": ""
       }
     ],
@@ -148,6 +148,17 @@
     "capabilities": [
       {
         "title": {
+          "zh": "短片摄影、灯光与后期",
+          "en": "Cinematography &  Gaffer & post-production"
+        },
+        "body": {
+          "zh": "在部分剧组作业中承担灯&摄摄影指导、灯&摄助理、剪辑与配乐选取等工作，参与从现场画面到成片节奏的组织。",
+          "en": "In various student film productions, I have worked as a director of photography, camera and lighting assistant, and editor, while also contributing to music selection. My involvement spans the creative process from on-set image-making to shaping the visual rhythm of the final film."
+        },
+        "projectId": ""
+      },
+      {
+        "title": {
           "zh": "静态摄影创作",
           "en": "Photographic work"
         },
@@ -159,18 +170,7 @@
       },
       {
         "title": {
-          "zh": "短片摄影与后期",
-          "en": "Cinematography & post-production"
-        },
-        "body": {
-          "zh": "在部分学生剧组作业中承担摄影、剪辑与配乐选取等工作，参与从现场画面到成片节奏的组织。",
-          "en": "On student film projects, I have taken on cinematography, editing and music selection, helping shape the work from on-set images to the rhythm of the finished film."
-        },
-        "projectId": "1-1"
-      },
-      {
-        "title": {
-          "zh": "剧组现场 · 持续学习",
+          "zh": "剧组实践",
           "en": "On set · learning in practice"
         },
         "body": {
@@ -191,6 +191,16 @@
     "cooperation": [
       {
         "title": {
+          "zh": "摄影指导（灯+摄）   / 灯光指导 / 焦点 /  灯摄助理",
+          "en": "DP / Gaffer/ Focus puller/ On-set support"
+        },
+        "body": {
+          "zh": "具有极强的现场沟通协调能力，能够参与剧组现场工作，在明确职责的基础上协作与实践。",
+          "en": "Strong on-set communication and coordination skills, with the ability to contribute effectively to film productions, collaborate across departments, and carry out assigned responsibilities within a clearly defined production workflow."
+        }
+      },
+      {
+        "title": {
           "zh": "静态影像拍摄",
           "en": "Photography"
         },
@@ -207,16 +217,6 @@
         "body": {
           "zh": "短片剪辑、叙事节奏与配乐选取。",
           "en": "Short-film editing, narrative rhythm and music selection."
-        }
-      },
-      {
-        "title": {
-          "zh": "摄影助理 / 灯光助理 / 焦点 /  现场协助",
-          "en": "Camera assistance / On-set support"
-        },
-        "body": {
-          "zh": "参与剧组现场工作，在明确职责的基础上协作与实践。",
-          "en": "Contributing to productions through clearly defined support roles and practical collaboration."
         }
       }
     ],
