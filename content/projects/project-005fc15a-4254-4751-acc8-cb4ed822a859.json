@@ -1,0 +1,39 @@
+{
+  "projectDate": "2026-12-26",
+  "concept": {
+    "zh": "在无法堪景的情况下提前制作不同的光位图预案，低预算狭小空间利用镜面反射diy 延长光路设计灯光，使效果尽可能贴近罗杰狄金斯的布光逻辑。操控阿莱摄影机搭配阿莱 UP 镜头，在摄影机运动，机械器材选取与镜头焦段选择上，全部结合狭小空间做了实际情况调整，目的仍是尽可能使效果贴近原片效果。",
+    "en": "Without the opportunity for an on-site location scout, I prepared multiple lighting diagrams in advance. Working within a limited budget and a confined space, I used a DIY mirror reflection setup to extend the light path and reproduce Roger Deakins’ lighting approach as closely as possible.\n\nShooting with an ARRI ALEXA Mini and ARRI/ZEISS Ultra Prime lenses, I adapted the camera movements, camera support equipment, and focal length choices to the spatial constraints of the location, aiming to remain as faithful as possible to the visual style of the original film."
+  },
+  "featured": false,
+  "order": 0,
+  "status": "published",
+  "cover": "https://res.cloudinary.com/zbbwj4ou/image/upload/v1798630688/moyan-web/2f427d52-3b05-4512-be71-0df89a66760b.webp",
+  "title": {
+    "zh": "老无所依",
+    "en": "No Country For Old Men"
+  },
+  "images": [
+    "https://res.cloudinary.com/zbbwj4ou/image/upload/v1798630724/moyan-web/766d9041-930d-4d2c-b8ea-f1b735e5ef5c.webp",
+    "https://res.cloudinary.com/zbbwj4ou/image/upload/v1798630728/moyan-web/26a28d18-8285-4913-8c15-f786fd2f25cc.webp",
+    "https://res.cloudinary.com/zbbwj4ou/image/upload/v1798630735/moyan-web/068ff3df-ee2b-4ac4-b88a-cf9771e75a2f.webp",
+    "https://res.cloudinary.com/zbbwj4ou/image/upload/v1798630738/moyan-web/a93231e8-93a7-4674-a0ba-b89824199c1a.webp",
+    "https://res.cloudinary.com/zbbwj4ou/image/upload/v1798630831/moyan-web/6d847092-030e-49d6-807d-ca63430b6a75.webp",
+    "https://res.cloudinary.com/zbbwj4ou/image/upload/v1798630835/moyan-web/4a21f957-a61f-4acf-af10-496bbc8341b3.webp",
+    "https://res.cloudinary.com/zbbwj4ou/image/upload/v1798630839/moyan-web/01e327aa-c58b-416f-8240-d5e4e25047a4.webp",
+    "https://res.cloudinary.com/zbbwj4ou/image/upload/v1798630841/moyan-web/a48f0266-651e-4876-9ae1-4af786e5b45c.webp",
+    "https://res.cloudinary.com/zbbwj4ou/image/upload/v1798630844/moyan-web/3758c423-7ac8-4ed3-a066-b916e2d23303.webp",
+    "https://res.cloudinary.com/zbbwj4ou/image/upload/v1798630845/moyan-web/3d2fb6f6-a95c-4f77-9045-f4c062ef53af.webp",
+    "https://res.cloudinary.com/zbbwj4ou/image/upload/v1798630847/moyan-web/c128ff6b-e8da-459b-bfb9-e1bdeac3a90f.webp",
+    "https://res.cloudinary.com/zbbwj4ou/image/upload/v1798630849/moyan-web/4a583594-a593-4c78-bde1-671c39abad03.webp",
+    "https://res.cloudinary.com/zbbwj4ou/image/upload/v1798630851/moyan-web/06161154-112a-483d-bf56-1c4cdfc6f79d.webp",
+    "https://res.cloudinary.com/zbbwj4ou/image/upload/v1798630853/moyan-web/0a93cd59-1fc1-476f-85ee-8121a820d704.webp",
+    "https://res.cloudinary.com/zbbwj4ou/image/upload/v1798630855/moyan-web/b9a91367-09a4-4f51-8350-f2647931a090.webp"
+  ],
+  "id": "project-005fc15a-4254-4751-acc8-cb4ed822a859",
+  "roles": {
+    "zh": "灯&摄DP",
+    "en": "Gaffer&DP"
+  },
+  "category": "film",
+  "subgroup": "none"
+}
